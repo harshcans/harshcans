@@ -25,8 +25,8 @@
 <br>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-harshsingh.netlify.app-2563EB?style=flat-square)](https://harshsingh.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/YOUR-HANDLE) <!-- EDIT: your LinkedIn URL -->
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-24292F?style=flat-square)](mailto:YOUR-EMAIL) <!-- EDIT: your email -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/harshcans) <!-- EDIT: your LinkedIn URL -->
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-24292F?style=flat-square)](mailto:harshcans@gmail.com) <!-- EDIT: your email -->
 
 </div>
 
