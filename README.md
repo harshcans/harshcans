@@ -242,7 +242,7 @@ sequenceDiagram
 
 Happy to talk about full-stack projects, open source or opportunities.
 
-[Portfolio](https://harshsingh.netlify.app) · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · [Email](mailto:YOUR-EMAIL) <!-- EDIT: same LinkedIn URL and email as above -->
+[Portfolio](https://harshsingh.netlify.app) · [LinkedIn](https://www.linkedin.com/in/harshcans) · [Email](mailto:harshcans@gmail.com) <!-- EDIT: same LinkedIn URL and email as above -->
 
 <div align="center">
 
