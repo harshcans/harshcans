@@ -24,7 +24,7 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-harshsingh.netlify.app-2563EB?style=flat-square)](https://harshsingh.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-harshsingh.vercel.app-2563EB?style=flat-square)](https://harshsingh.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/harshcans) <!-- EDIT: your LinkedIn URL -->
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-24292F?style=flat-square)](mailto:harshcans@gmail.com) <!-- EDIT: your email -->
 
@@ -242,7 +242,7 @@ sequenceDiagram
 
 Happy to talk about full-stack projects, open source or opportunities.
 
-[Portfolio](https://harshsingh.netlify.app) · [LinkedIn](https://www.linkedin.com/in/harshcans) · [Email](mailto:harshcans@gmail.com) <!-- EDIT: same LinkedIn URL and email as above -->
+[Portfolio](https://harshsingh.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harshcans) · [Email](mailto:harshcans@gmail.com) <!-- EDIT: same LinkedIn URL and email as above -->
 
 <div align="center">
 
