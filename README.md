@@ -1,17 +1,19 @@
 <div align="center">
 
-<!-- Header banner: instant crisp contrast without fade delay -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:2563EB&height=175&section=header&text=Harsh%20Singh&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%C2%B7%20Backend%20Developer&descSize=18&descAlignY=62" width="100%" alt="Harsh Singh — Full-Stack and Backend Developer" />
+<!-- Streaming-style hero banner -->
+<a href="https://harshsingh.vercel.app">
+  <img src="./assets/hero-banner.png" width="100%" alt="Harsh Singh — Full-Stack and Backend Developer" />
+</a>
 
 <!-- Typing animation: adapts cleanly to light and dark mode -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=60A5FA&center=true&vCenter=true&width=660&height=36&lines=React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Secure+auth+%C2%B7+Real-time+apps+%C2%B7+Event-driven+APIs;Automated+tests+%C2%B7+CI%2FCD+%C2%B7+Shipping+to+production">
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=2563EB&center=true&vCenter=true&width=660&height=36&lines=React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Secure+auth+%C2%B7+Real-time+apps+%C2%B7+Event-driven+APIs;Automated+tests+%C2%B7+CI%2FCD+%C2%B7+Shipping+to+production">
-  <img alt="React, Next.js, Node.js, PostgreSQL, MongoDB. Secure auth, real-time apps, event-driven APIs." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=2563EB&center=true&vCenter=true&width=660&height=36&lines=React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Secure+auth+%C2%B7+Real-time+apps+%C2%B7+Event-driven+APIs;Automated+tests+%C2%B7+CI%2FCD+%C2%B7+Shipping+to+production">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=A78BFA&center=true&vCenter=true&width=660&height=36&lines=React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Secure+auth+%C2%B7+Real-time+apps+%C2%B7+Event-driven+APIs;Automated+tests+%C2%B7+CI%2FCD+%C2%B7+Shipping+to+production">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=5B21B6&center=true&vCenter=true&width=660&height=36&lines=React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Secure+auth+%C2%B7+Real-time+apps+%C2%B7+Event-driven+APIs;Automated+tests+%C2%B7+CI%2FCD+%C2%B7+Shipping+to+production">
+  <img alt="React, Next.js, Node.js, PostgreSQL, MongoDB. Secure auth, real-time apps, event-driven APIs." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=5B21B6&center=true&vCenter=true&width=660&height=36&lines=React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Secure+auth+%C2%B7+Real-time+apps+%C2%B7+Event-driven+APIs;Automated+tests+%C2%B7+CI%2FCD+%C2%B7+Shipping+to+production">
 </picture>
 
 <p>
-  <a href="https://harshsingh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-harshsingh.vercel.app-2563EB?style=flat" alt="Portfolio" /></a>
+  <a href="https://harshsingh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-harshsingh.vercel.app-5B21B6?style=flat" alt="Portfolio" /></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/harshcans"><img src="https://img.shields.io/badge/LinkedIn-%2Fin%2Fharshcans-0A66C2?style=flat" alt="LinkedIn" /></a>
   &nbsp;
@@ -138,7 +140,7 @@ sequenceDiagram
 Always open to talking about full-stack engineering, backend architecture, open source, or SDE/internship opportunities.
 
 <p align="left">
-  <a href="https://harshsingh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-harshsingh.vercel.app-2563EB?style=flat" alt="Portfolio" /></a>
+  <a href="https://harshsingh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-harshsingh.vercel.app-5B21B6?style=flat" alt="Portfolio" /></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/harshcans"><img src="https://img.shields.io/badge/LinkedIn-%2Fin%2Fharshcans-0A66C2?style=flat" alt="LinkedIn" /></a>
   &nbsp;
@@ -149,7 +151,7 @@ Always open to talking about full-stack engineering, backend architecture, open 
 
 <div align="center">
 
-<!-- Animated footer to match the header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:2563EB&height=90&section=footer" width="100%" alt="" />
+<!-- Animated footer matching the banner palette -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D12,50:2E1065,100:5B21B6&height=90&section=footer" width="100%" alt="" />
 
 </div>
