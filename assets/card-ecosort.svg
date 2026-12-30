@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" role="img" aria-label="EcoSort AI visual constellation card">
+  <defs>
+    <linearGradient id="eco-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D7A4B"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="260" rx="14" fill="url(#eco-bg)"/>
+  <rect x="1" y="1" width="478" height="258" rx="13" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- Subtle orbit rings -->
+  <circle cx="240" cy="136" r="82" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.2"/>
+  <circle cx="240" cy="136" r="126" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+
+  <!-- Language / ML pill -->
+  <rect x="24" y="22" width="124" height="26" rx="13" fill="#FACC15"/>
+  <text x="86" y="39" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">FastAPI · CNN</text>
+
+  <!-- Connection lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.5">
+    <line x1="240" y1="136" x2="240" y2="46"/>
+    <line x1="240" y1="136" x2="380" y2="72"/>
+    <line x1="240" y1="136" x2="398" y2="168"/>
+    <line x1="240" y1="136" x2="240" y2="222"/>
+    <line x1="240" y1="136" x2="92"  y2="176"/>
+    <line x1="240" y1="136" x2="112" y2="90"/>
+  </g>
+
+  <!-- Category nodes -->
+  <circle cx="240" cy="46"  r="8"  fill="#F472B6"/>
+  <circle cx="380" cy="72"  r="10" fill="#FFFFFF"/>
+  <circle cx="398" cy="168" r="9"  fill="#FB7185"/>
+  <circle cx="240" cy="222" r="10" fill="#FBBF24">
+    <animate attributeName="r" values="9;11.5;9" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="92"  cy="176" r="9"  fill="#38BDF8"/>
+  <circle cx="112" cy="90"  r="8"  fill="#A3E635">
+    <animate attributeName="r" values="7.5;9.5;7.5" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Center pill -->
+  <rect x="156" y="112" width="168" height="48" rx="24" fill="#FFFFFF"/>
+  <text x="240" y="143" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="700" fill="#064E3B">EcoSort AI</text>
+</svg>
