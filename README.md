@@ -1,24 +1,24 @@
 <div align="center">
 
-<!-- Animated header: waving gradient banner with fade-in name -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:2563EB&height=205&section=header&text=Harsh%20Singh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20%C2%B7%20Backend%20Developer&descSize=19&descAlignY=58" width="100%" alt="Harsh Singh — Full-Stack and Backend Developer" />
+<!-- Header banner: instant crisp contrast without fade delay -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:2563EB&height=175&section=header&text=Harsh%20Singh&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%C2%B7%20Backend%20Developer&descSize=18&descAlignY=62" width="100%" alt="Harsh Singh — Full-Stack and Backend Developer" />
 
 <!-- Typing animation: adapts cleanly to light and dark mode -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=60A5FA&center=true&vCenter=true&width=660&height=40&lines=React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Secure+auth+%C2%B7+Real-time+apps+%C2%B7+Event-driven+APIs;Automated+tests+%C2%B7+CI%2FCD+%C2%B7+Shipping+to+production">
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=2563EB&center=true&vCenter=true&width=660&height=40&lines=React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Secure+auth+%C2%B7+Real-time+apps+%C2%B7+Event-driven+APIs;Automated+tests+%C2%B7+CI%2FCD+%C2%B7+Shipping+to+production">
-  <img alt="React, Next.js, Node.js, PostgreSQL, MongoDB. Secure auth, real-time apps, event-driven APIs." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=2563EB&center=true&vCenter=true&width=660&height=40&lines=React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Secure+auth+%C2%B7+Real-time+apps+%C2%B7+Event-driven+APIs;Automated+tests+%C2%B7+CI%2FCD+%C2%B7+Shipping+to+production">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=60A5FA&center=true&vCenter=true&width=660&height=36&lines=React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Secure+auth+%C2%B7+Real-time+apps+%C2%B7+Event-driven+APIs;Automated+tests+%C2%B7+CI%2FCD+%C2%B7+Shipping+to+production">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=2563EB&center=true&vCenter=true&width=660&height=36&lines=React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Secure+auth+%C2%B7+Real-time+apps+%C2%B7+Event-driven+APIs;Automated+tests+%C2%B7+CI%2FCD+%C2%B7+Shipping+to+production">
+  <img alt="React, Next.js, Node.js, PostgreSQL, MongoDB. Secure auth, real-time apps, event-driven APIs." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=2563EB&center=true&vCenter=true&width=660&height=36&lines=React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Secure+auth+%C2%B7+Real-time+apps+%C2%B7+Event-driven+APIs;Automated+tests+%C2%B7+CI%2FCD+%C2%B7+Shipping+to+production">
 </picture>
 
-<br>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-harshsingh.vercel.app-2563EB?style=flat-square)](https://harshsingh.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%2Fin%2Fharshcans-0A66C2?style=flat-square)](https://www.linkedin.com/in/harshcans)
-[![Email](https://img.shields.io/badge/Email-harshcans%40gmail.com-1E293B?style=flat-square)](mailto:harshcans@gmail.com)
+<p>
+  <a href="https://harshsingh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-harshsingh.vercel.app-2563EB?style=flat" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/harshcans"><img src="https://img.shields.io/badge/LinkedIn-%2Fin%2Fharshcans-0A66C2?style=flat" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:harshcans@gmail.com"><img src="https://img.shields.io/badge/Email-harshcans%40gmail.com-1E293B?style=flat" alt="Email" /></a>
+</p>
 
 </div>
-
-<br>
 
 ## About
 
@@ -34,74 +34,22 @@ I care about **clean API contracts, strict input validation, automated testing, 
 
 ## Featured projects
 
-<table>
-<tr>
-<td valign="top" width="50%">
+<p align="center">
+  <a href="https://github.com/harshcans/chat-application"><img src="./assets/project-chat.svg" width="48.5%" alt="Real-Time Chat Application — GitHub" /></a>
+  &nbsp;
+  <a href="https://github.com/harshcans/educans"><img src="./assets/project-educans.svg" width="48.5%" alt="Educans — GitHub" /></a>
+</p>
 
-<a href="https://github.com/harshcans/chat-application">
-  <img src="./assets/card-chat.svg" width="100%" alt="Real-Time Chat Application" />
-</a>
+<p align="center">
+  <a href="https://github.com/harshcans/hookflow"><img src="./assets/project-hookflow.svg" width="48.5%" alt="HookFlow — GitHub" /></a>
+  &nbsp;
+  <a href="https://github.com/harshcans/EcoSort-Ai"><img src="./assets/project-ecosort.svg" width="48.5%" alt="EcoSort AI — GitHub" /></a>
+</p>
 
-### [Real-Time Chat Application](https://github.com/harshcans/chat-application)
-
-Real-time messaging backend and client featuring email OTP verification, JWT access/refresh rotation, and membership-checked Socket.IO rooms.
-
-<a href="https://github.com/harshcans/chat-application">
-  <img src="./assets/btn-github.svg" width="100%" alt="View Real-Time Chat Application on GitHub" />
-</a>
-
-</td>
-<td valign="top" width="50%">
-
-<a href="https://github.com/harshcans/educans">
-  <img src="./assets/card-educans.svg" width="100%" alt="Educans" />
-</a>
-
-### [Educans](https://github.com/harshcans/educans)
-
-Education-resources web app with in-browser PDF rendering via pdf.js, client-side OCR using Tesseract.js, and Firebase/Supabase integrations.
-
-<a href="https://github.com/harshcans/educans"><img src="./assets/btn-github-half.svg" width="49%" alt="View Educans on GitHub" /></a>
-<a href="https://educans.vercel.app/"><img src="./assets/btn-live-half.svg" width="49%" alt="Open Educans Live Demo" /></a>
-
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
-
-<a href="https://github.com/harshcans/hookflow">
-  <img src="./assets/card-hookflow.svg" width="100%" alt="HookFlow" />
-</a>
-
-### [HookFlow](https://github.com/harshcans/hookflow)
-
-Event-ingestion and webhook delivery platform built with Express 5, PostgreSQL + Prisma 7, Redis/BullMQ, Docker, and Jest + Supertest CI.
-
-<a href="https://github.com/harshcans/hookflow">
-  <img src="./assets/btn-github.svg" width="100%" alt="View HookFlow on GitHub" />
-</a>
-
-</td>
-<td valign="top" width="50%">
-
-<a href="https://github.com/harshcans/EcoSort-Ai">
-  <img src="./assets/card-ecosort.svg" width="100%" alt="EcoSort AI" />
-</a>
-
-### [EcoSort AI](https://github.com/harshcans/EcoSort-Ai)
-
-AI waste classification system pairing a FastAPI + TensorFlow/Keras CNN service with an OTP-authenticated, rate-limited Express API and Jest tests.
-
-<a href="https://github.com/harshcans/EcoSort-Ai">
-  <img src="./assets/btn-github.svg" width="100%" alt="View EcoSort AI on GitHub" />
-</a>
-
-</td>
-</tr>
-</table>
-
-<p align="right">
-  <a href="https://github.com/harshcans?tab=repositories"><b>Browse all repositories →</b></a>
+<p align="center">
+  <a href="https://educans.vercel.app/"><img src="https://img.shields.io/badge/Educans_Live_Demo_%E2%86%97-2563EB?style=flat" alt="Educans Live Demo" /></a>
+  &nbsp;
+  <a href="https://github.com/harshcans?tab=repositories"><img src="https://img.shields.io/badge/Browse_All_Repositories_%E2%86%92-1E293B?style=flat" alt="Browse all repositories" /></a>
 </p>
 
 <details>
@@ -135,58 +83,43 @@ sequenceDiagram
 
 ## Tech stack
 
-<table>
-<tr>
-<td width="150"><b>Front end</b></td>
-<td>
+<p>
+  <b>Front end</b><br>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite" />
+</p>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+<p>
+  <b>Back end</b><br>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+</p>
 
-</td>
-</tr>
-<tr>
-<td><b>Back end</b></td>
-<td>
+<p>
+  <b>Data &amp; infra</b><br>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white" alt="Supabase" />
+</p>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td><b>Data &amp; infra</b></td>
-<td>
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td><b>Testing &amp; tools</b></td>
-<td>
-
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-</td>
-</tr>
-</table>
+<p>
+  <b>Testing &amp; tools</b><br>
+  <img src="https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white" alt="Jest" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
 
 <sub>Also used: HTML/CSS · Mongoose · BullMQ · Zod · TensorFlow/Keras · Cloudinary · bcrypt · Nodemailer · pdf.js · Tesseract.js</sub>
 
@@ -204,7 +137,15 @@ sequenceDiagram
 
 Always open to talking about full-stack engineering, backend architecture, open source, or SDE/internship opportunities.
 
-[Portfolio](https://harshsingh.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harshcans) · [Email](mailto:harshcans@gmail.com)
+<p align="left">
+  <a href="https://harshsingh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-harshsingh.vercel.app-2563EB?style=flat" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/harshcans"><img src="https://img.shields.io/badge/LinkedIn-%2Fin%2Fharshcans-0A66C2?style=flat" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://github.com/harshcans"><img src="https://img.shields.io/badge/GitHub-%40harshcans-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+  &nbsp;
+  <a href="mailto:harshcans@gmail.com"><img src="https://img.shields.io/badge/Email-harshcans%40gmail.com-1E293B?style=flat" alt="Email" /></a>
+</p>
 
 <div align="center">
 
